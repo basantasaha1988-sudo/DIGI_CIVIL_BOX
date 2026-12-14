@@ -1,6 +1,6 @@
 <div align="center">
 
-# CivilierERP
+# DIGI_CIVIL_BOX
 
 **One system for the whole life of a construction company —
 from the first land enquiry to the last flat handed over.**
@@ -18,7 +18,7 @@ Built by [Rajwada Infotech](https://rajwadainfotech.com), Kolkata.
 ---
 
 Construction firms usually run on a patchwork: a spreadsheet for the BOQ, a ledger package for accounts, WhatsApp
-for site progress, a drawer of paper for land deeds. CivilierERP replaces the patchwork with one database, one set of
+for site progress, a drawer of paper for land deeds. DIGI_CIVIL_BOX replaces the patchwork with one database, one set of
 approvals and one audit trail — on the web for the office, and on ten purpose-built mobile apps for the people on
 site, at the gate and in the field.
 
@@ -71,8 +71,8 @@ You need **Node 24** (see `.nvmrc`), **SQL Server 2019+** and **Redis 7+**. Dock
 rather not install them.
 
 ```bash
-git clone https://github.com/Rajwada-Infotech/CivilierERP.git
-cd CivilierERP
+git clone https://github.com/Rajwada-Infotech/DIGI_CIVIL_BOX.git
+cd DIGI_CIVIL_BOX
 
 npm install                     # the web app
 npm --prefix backend install    # the API
@@ -106,16 +106,16 @@ Every app lives under `mobile/`, talks to the same API and is built and publishe
 
 | Folder | App | For |
 |---|---|---|
-| `mobile/admin` | CivilierERP Admin | Approvals and administration on the go |
-| `mobile/finance-material` | CivilierERP | Requests, POs, GRN and vehicle in/out |
-| `mobile/cwd` | Civilier Work DPR | Allocation, transfer and daily site reporting |
-| `mobile/crm` | Civilier CRM | The sales and CRM team |
-| `mobile/maintenance` | Civilier Home | Customers: their flat, payments and service requests |
+| `mobile/admin` | DIGI_CIVIL_BOX Admin | Approvals and administration on the go |
+| `mobile/finance-material` | DIGI_CIVIL_BOX | Requests, POs, GRN and vehicle in/out |
+| `mobile/cwd` | DIGI_CIVIL_BOX Work DPR | Allocation, transfer and daily site reporting |
+| `mobile/crm` | DIGI_CIVIL_BOX CRM | The sales and CRM team |
+| `mobile/maintenance` | DIGI_CIVIL_BOX Home | Customers: their flat, payments and service requests |
 | `mobile/employee` | Employee Portal | Attendance, week-offs and leave |
-| `mobile/follow-up` | Civilier Follow-Up | Tasks and recurring updates |
-| `mobile/fixed-asset` | Civilier Fixed Asset | Asset register and tagging |
-| `mobile/security-intercom` | Civilier Security | Guards, security admins and residents |
-| `mobile/supplier` | CivilierERP Supplier | Vendors: their orders and deliveries |
+| `mobile/follow-up` | DIGI_CIVIL_BOX Follow-Up | Tasks and recurring updates |
+| `mobile/fixed-asset` | DIGI_CIVIL_BOX Fixed Asset | Asset register and tagging |
+| `mobile/security-intercom` | DIGI_CIVIL_BOX Security | Guards, security admins and residents |
+| `mobile/supplier` | DIGI_CIVIL_BOX Supplier | Vendors: their orders and deliveries |
 
 ```bash
 cd mobile/cwd && npm install && npx expo start
@@ -127,7 +127,7 @@ releases are offered from the web app's *Download Android App* page.
 ## Finding your way around
 
 ```
-CivilierERP/
+DIGI_CIVIL_BOX/
 ├── src/                 the web app
 │   ├── pages/           one folder per module — finance, material, legal, civilworkdpr, CRM, hrpayroll …
 │   ├── components/      shared UI: the sheet, data tables, dialogs, layout
@@ -157,7 +157,7 @@ CivilierERP/
 
 ## Where things stand
 
-CivilierERP is in active development and in daily use, with modules moving onto the drawing-sheet design one at a
+DIGI_CIVIL_BOX is in active development and in daily use, with modules moving onto the drawing-sheet design one at a
 time. Expect the web app and API to change weekly; database changes always arrive as migrations.
 
 ## Security
